@@ -3,20 +3,20 @@
         const productsData = [
             {
                 id: 1,
-                name: "Dimsum Goreng Keju Lumer Isi 4",
-                category: "kukus",
+                name: "Dimsum Goreng Keju Lumer Mentai Isi 4",
+                category: "goreng",
                 price: 18000,
                 rating: 4.9,
                 badge: "Terlaris",
                 badgeColor: "bg-brand-amber text-brand-darkred",
-                desc: "Siomay ayam kukus lembut isi 4 pcs dengan daging tebal dan bumbu otentik.",
-                image: "image/Dimsum Goreng Keju Lumer Mentai isi 4.jpg"
+                desc: "olahan daging ayam & udang isi 4 pcs yang dibalut kulit tahu dan saus mentai.",
+                image: "image/Dimsum Goreng Keju Lumer Mentai Isi 4.jpg"
             },
             {
                 id: 2,
                 name: "Paket All Dimsum",
                 category: "kukus",
-                price: 24000,
+                price: 124000,
                 rating: 5.0,
                 badge: "Rekomendasi Pas Lagi Barengan",
                 badgeColor: "bg-brand-crimson text-white",
@@ -70,25 +70,25 @@
             },
             {
                 id: 7,
-                name: "Paket Mix Narawi (12 Pcs)",
+                name: "Big Dimsum Mentai",
                 category: "paket",
-                price: 58000,
+                price: 60000,
                 rating: 5.0,
                 badge: "Hemat 15%",
                 badgeColor: "bg-red-600 text-white",
                 desc: "Kombinasi siomay ayam, hakau, mentai, & lumpia kulit tahu lengkap dengan saus.",
-                image: "image/order.jpg"
+                image: "image/isi 16.jpg"
             },
             {
                 id: 8,
-                name: "Saus Merah Spesial Narawi",
-                category: "saus",
+                name: "Pangsit Goreng Kuah Keju",
+                category: "kuah",
                 price: 8000,
                 rating: 4.9,
                 badge: "Pelengkap",
                 badgeColor: "bg-brand-darkred text-white",
                 desc: "Botol saus cabai otentik resep rahasia Narawi pedas, gurih & manis (100ml).",
-                image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&q=80&w=500"
+                image: "image/Pangsit Goreng Kuah Keju.jpg"
             }
         ];
 
