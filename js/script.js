@@ -42,7 +42,7 @@
                 rating: 4.8,
                 badge: "Renyah",
                 badgeColor: "bg-yellow-600 text-white",
-                desc: "Olahan ayam & udang dibalut kulit tahu renyah garing isi 3 pcs.",
+                desc: "Olahan ayam & udang dibalut kulit tahu renyah garing isi 4 pcs.",
                 image: "image/Dimsum Goreng Keju Lumer.jpg"
             },
             {
@@ -58,14 +58,14 @@
             },
             {
                 id: 6,
-                name: "Dimsum Spicy Mayo isi 6",
-               category: "kukus",
-                price: 25000,
+                name: "Dimsum Spicy Mayo isi 8",
+                category: "kukus",
+                price: 35000,
                 rating: 4.9,
                 badge: "Special",
                 badgeColor: "bg-purple-600 text-white",
-                desc: "Siomay ayam dengan saus mayo pedas isi 6 pcs.",
-                image:"image/Dimsum Spicy Mayo Isi 6.jpg"
+                desc: "Siomay ayam dengan saus mayo pedas isi 8 pcs.",
+                image:"image/Dimsum Spicy Mayo Isi 8.jpg"
                
             },
             {
@@ -83,7 +83,7 @@
                 id: 8,
                 name: "Pangsit Goreng Kuah Keju",
                 category: "kuah",
-                price: 8000,
+                price: 21000,
                 rating: 4.9,
                 badge: "Pelengkap",
                 badgeColor: "bg-brand-darkred text-white",
