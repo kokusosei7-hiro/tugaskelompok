@@ -15,12 +15,12 @@
             {
                 id: 2,
                 name: "Paket All Dimsum",
-                category: "kukus",
+                category: "paket",
                 price: 124000,
                 rating: 5.0,
                 badge: "Rekomendasi Pas Lagi Barengan",
                 badgeColor: "bg-brand-crimson text-white",
-                desc: "Kulit Hakau bening kenyal isi udang utuh segar pilihan isi 4 pcs.",
+                desc: " paket hemat isi Mix Platter, Dimsum Mentai, Dimsum Goreng Keju Lumer, dan Pangsit Kuah Pedas.",
                 image: "image/All Dimsum.jpg"
             },
             {
@@ -31,7 +31,7 @@
                 rating: 4.9,
                 badge: "Favorit",
                 badgeColor: "bg-orange-500 text-white",
-                desc: "Siomay ayam disiram saus mentai creamy lezat & torched sempurna isi 4 pcs.",
+                desc: "Dimsum Original Special Isi 6 yang gurih.",
                 image: "image/Dimsum Original Isi 6.jpg"
             },
             {
@@ -49,23 +49,23 @@
                 id: 5,
                 name: "Mix Platter",
                 category: "goreng",
-                price: 21000,
+                price: 85000,
                 rating: 4.7,
                 badge: "Baru",
                 badgeColor: "bg-green-600 text-white",
-                desc: "Ekado krispi isi daging olahan dan telur puyuh utuh isi 3 pcs.",
+                desc: "Dimsum Mentai, Pangsit Goreng, dan Dimsum Goreng.",
                 image: "image/Mix Platter.jpg"
             },
             {
                 id: 6,
-                name: "Dimsum Mozzarella Lumer",
-                category: "kukus",
+                name: "Dimsum Spicy Mayo isi 6",
+               category: "kukus",
                 price: 25000,
                 rating: 4.9,
                 badge: "Special",
                 badgeColor: "bg-purple-600 text-white",
-                desc: "Siomay ayam dengan keju mozzarella melimpah yang meleleh saat digigit isi 4 pcs.",
-                image:"image/isi lumer.jpg"
+                desc: "Siomay ayam dengan saus mayo pedas isi 6 pcs.",
+                image:"image/Dimsum Spicy Mayo Isi 6.jpg"
                
             },
             {
@@ -76,7 +76,7 @@
                 rating: 5.0,
                 badge: "Hemat 15%",
                 badgeColor: "bg-red-600 text-white",
-                desc: "Kombinasi siomay ayam, hakau, mentai, & lumpia kulit tahu lengkap dengan saus.",
+                desc: "Dimsum Mentai isi 16 pcs Porsi Besar Cocok untuk bersama.",
                 image: "image/isi 16.jpg"
             },
             {
@@ -87,8 +87,8 @@
                 rating: 4.9,
                 badge: "Pelengkap",
                 badgeColor: "bg-brand-darkred text-white",
-                desc: "Botol saus cabai otentik resep rahasia Narawi pedas, gurih & manis (100ml).",
-                image: "image/Pangsit Goreng Kuah Keju.jpg"
+                desc: "Pangsit Kuah keju special.",
+                image: "image/Pangsit Goreng Kuah Keju Isi 5.jpg"
             }
         ];
 
